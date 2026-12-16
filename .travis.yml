@@ -1,5 +1,12 @@
 language: perl
 
+branches:
+  only:
+   - main
+   - master
+   - /^release\/.*/
+   - /^postreleasefix\/.*/
+
 os:
   - linux
 
